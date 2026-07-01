@@ -1,0 +1,58 @@
+canonical_identifier: bkk:krp/KR6j0541/T/v1
+canonical_location: https://kanripo.org/bkk/KR6j0541/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 北斗七星護摩法
+  identifiers:
+    krp: KR6j0541
+    cbeta: T21n1310
+    cbeta_old_id: T21n1310
+    authorityid: CA0000280
+    json_key: T1310
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T21/T21n1310.xml
+    old_id: T21n1310
+  edition:
+    short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6j0541_000-T.yaml, hash: 'sha256:d0fdc62f733c1976fafa9d7f6fdc2df1c8a52f8d6cf684e8b8d3a77998305316'}
+  - {seq: 1, filename: KR6j0541_001-T.yaml, hash: 'sha256:ff786e27a68fd009cba9392c60598d2ff3ddce2ed1257945111163050a6f104f'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6j0541_000-T.markers.yaml, hash: 'sha256:b4c9e101798cd349f49008a47164cc92824aefca775ed4267dd96f6cbeb4c658'}
+  - {seq: 1, role: markers, filename: assets/KR6j0541_001-T.markers.yaml, hash: 'sha256:1c8bce545167863c8648db0eefa3f2537640c539edf9475508fc46b1b38dfac1'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6j0541_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 2405
+  label: 北斗七星護摩法複熾盛光法
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6j0541_T_001-mulu-1
+    span:
+    - body
+    - 1594
+    - 1594
+  label: 北斗法
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6j0541_T_001-mulu-2
+    span:
+    - body
+    - 1597
+    - 1597
+  label: 熾盛光要法
+  type: mulu
+  level: 1
+hash: sha256:83a40ca15d8a9935f8f6de604d7ecf44883efb5fb53725ccd4b5fb112f56c76b

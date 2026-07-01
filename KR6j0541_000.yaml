@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6j0541/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 北斗七星護摩法
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T21/T21n1310.xml
+    old_id: T21n1310
+hash: sha256:d0fdc62f733c1976fafa9d7f6fdc2df1c8a52f8d6cf684e8b8d3a77998305316
