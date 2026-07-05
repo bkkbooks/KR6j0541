@@ -25,9 +25,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6j0541_000.yaml, hash: 'sha256:d0fdc62f733c1976fafa9d7f6fdc2df1c8a52f8d6cf684e8b8d3a77998305316'}
-  - {seq: 1, filename: KR6j0541_001.yaml, hash: 'sha256:d5143944aaae9d4baaaf8fe116d6e9afc411dec60780186c2d5c6ce055741a51'}
+  - {seq: 1, filename: KR6j0541_001.yaml, hash: 'sha256:ff786e27a68fd009cba9392c60598d2ff3ddce2ed1257945111163050a6f104f'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6j0541_001.markers.yaml, hash: 'sha256:a1eff57f55ef6ac978f51ce89031e9af8883db357af44525394adbf9d3684a32'}
+  - {seq: 0, role: markers, filename: assets/KR6j0541_000.markers.yaml, hash: 'sha256:737cc8514738931557fb38f39f70c051540a211bab9f349263cb0db0927b8369'}
+  - {seq: 1, role: markers, filename: assets/KR6j0541_001.markers.yaml, hash: 'sha256:2b15760165b75621cb98c2fddaaac01532458fe9b0002b81e3176e3f14122484'}
 table_of_contents:
 - ref:
     seq: 1
@@ -59,7 +60,4 @@ table_of_contents:
   label: 熾盛光要法
   type: mulu
   level: 1
-hash: sha256:231f72d479a636e6a9cb695d4a891a60c3cd971f4951c5f9fd9937f3e3111d57
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:c6531c31a9301e3104f09a3b155668cf6d2ab56597dbcb53931225aba43e4575
