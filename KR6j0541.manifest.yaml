@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6j0541/v1
 canonical_location: https://kanripo.org/bkk/KR6j0541/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 北斗七星護摩法
   identifiers:
@@ -25,10 +25,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6j0541_000.yaml, hash: 'sha256:d0fdc62f733c1976fafa9d7f6fdc2df1c8a52f8d6cf684e8b8d3a77998305316'}
-  - {seq: 1, filename: KR6j0541_001.yaml, hash: 'sha256:ff786e27a68fd009cba9392c60598d2ff3ddce2ed1257945111163050a6f104f'}
+  - {seq: 1, filename: KR6j0541_001.yaml, hash: 'sha256:4d59d53cc554e9384785984f52c18492ca6cebb338fb1816de1527d4a3490e9b'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6j0541_000.markers.yaml, hash: 'sha256:737cc8514738931557fb38f39f70c051540a211bab9f349263cb0db0927b8369'}
-  - {seq: 1, role: markers, filename: assets/KR6j0541_001.markers.yaml, hash: 'sha256:2b15760165b75621cb98c2fddaaac01532458fe9b0002b81e3176e3f14122484'}
+  - {seq: 1, role: markers, filename: assets/KR6j0541_001.markers.yaml, hash: 'sha256:3f61c3ab3a0de302815922355fcefe09f70994ba7d6c7803c9e6ddd33059a621'}
 table_of_contents:
 - ref:
     seq: 1
@@ -60,4 +60,7 @@ table_of_contents:
   label: 熾盛光要法
   type: mulu
   level: 1
-hash: sha256:c6531c31a9301e3104f09a3b155668cf6d2ab56597dbcb53931225aba43e4575
+hash: sha256:045bfc97ffb21c6a824dd66e1fee35b1580fc56c035133b6ff66adfa480745d2
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
